@@ -1,0 +1,65 @@
+<style>
+.t { background-color: red; weight: 100px; height: 100px; }
+body { display: flex; gap: 8px;}
+figure { margin:0; display:flex; flex-direction:column; gap:.5rem; align-items:center; }
+figcaption { font-weight:600; font-size:.9rem; text-align:center; }
+ 
+</style>
+
+<figure>
+  <figcaption>PNG</figcaption>
+  <img src="blue.png" class=t>
+</figure>
+
+<figure>
+  <figcaption>SWF</figcaption>
+  <object type="application/x-shockwave-flash"
+    data="blue.swf"
+    width="100" height="100" class=t>
+    <param name="movie" value="blue.swf" />
+    <param name="wmode" value="opaque" />
+    <embed src="blue.swf"
+           width="100" height="100"
+           type="application/x-shockwave-flash">
+    </embed>
+  </object>
+</figure>
+
+<figure>
+  <figcaption>QT SVQ1</figcaption>
+<object
+    classid="clsid:02BF25D5-8C17-4B23-BC80-D3488ABDDC6B"
+    codebase="http://www.apple.com/qtactivex/qtplugin.cab"
+    width="100" height="100" class=t>
+    <param name="src" value="blue-svq1.mov" />
+    <param name="controller" value="true" />
+    <param name="autoplay" value="false" />
+    <param name="loop" value="false" />
+    <embed
+      src="blue-svq1.mov"
+      width="100" height="100"
+      controller="true"
+      autoplay="false"
+      loop="false"
+      type="video/quicktime"
+      pluginspage="https://support.apple.com/downloads/quicktime">
+    </embed>
+  </object>
+</figure>
+
+<figure>
+  <figcaption>RM RV20</figcaption>
+<object classid='CLSID:CFCDAA03-8BE4-11CF-B84B-0020AFBBCCFA' width="100" height="100" class=t>
+  <param name="src" value="blue-rv20.rm">
+  <param name="controls" value="ImageWindow">
+  <param name="autostart" value="false">
+
+  <embed src="blue-rv20.rm"
+         type="audio/x-pn-realaudio-plugin"
+         width="100" height="100"
+         controls="ImageWindow"
+         autostart="false">
+  </embed>
+</object>
+
+</figure>
