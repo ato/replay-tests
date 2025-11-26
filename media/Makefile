@@ -1,4 +1,4 @@
-ALL := blue.png blue.swf blue.swf blue-svq1.mov blue-rv20.rm
+ALL := blue.png blue.swf blue.swf blue-svq1.mov blue-rv20.rm blue.webm
 
 .PHONY: all clean
 all: $(ALL)
@@ -11,6 +11,9 @@ blue.png:
 
 blue.swf: blue.png
 	png2swf -o $@ $<
+
+blue.webm: blue.png
+	ffmpeg -loglevel warning -loop 1 -i $< -t 5 -c:v libvpx $@
 
 blue-svq1.mov: blue.png
 	ffmpeg -loglevel warning -loop 1 -i $< -t 5 -c:v svq1 -q:v 5 -pix_fmt yuv410p $@
